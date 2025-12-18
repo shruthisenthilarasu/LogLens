@@ -1,0 +1,8 @@
+{"timestamp": "2024-01-15T10:00:00", "level": "INFO", "message": "Application started", "service": "api"}
+{"timestamp": "2024-01-15T10:00:15", "level": "INFO", "message": "Database connection established", "service": "api"}
+{"timestamp": "2024-01-15T10:01:00", "level": "ERROR", "message": "Failed to connect to external service", "service": "api"}
+{"timestamp": "2024-01-15T10:01:05", "level": "ERROR", "message": "Failed to connect to external service", "service": "api"}
+{"timestamp": "2024-01-15T10:01:10", "level": "ERROR", "message": "Failed to connect to external service", "service": "api"}
+{"timestamp": "2024-01-15T10:02:00", "level": "WARN", "message": "High memory usage detected", "service": "api"}
+{"timestamp": "2024-01-15T10:03:00", "level": "INFO", "message": "Request processed successfully", "service": "api"}
+

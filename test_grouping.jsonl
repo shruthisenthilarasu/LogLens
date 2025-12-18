@@ -1,0 +1,7 @@
+{"timestamp": "2024-01-15T10:00:00", "level": "INFO", "message": "Request started", "service": "api"}
+{"timestamp": "2024-01-15T10:00:00.5", "level": "INFO", "message": "Database query executed", "service": "api"}
+{"timestamp": "2024-01-15T10:00:01", "level": "ERROR", "message": "Connection timeout", "service": "api"}
+{"timestamp": "2024-01-15T10:00:01.2", "level": "ERROR", "message": "Connection timeout", "service": "api"}
+{"timestamp": "2024-01-15T10:00:01.5", "level": "ERROR", "message": "Connection timeout", "service": "api"}
+{"timestamp": "2024-01-15T10:00:05", "level": "INFO", "message": "Request completed", "service": "api"}
+
